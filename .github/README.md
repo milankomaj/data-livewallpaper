@@ -4,7 +4,7 @@
 - ##### Changed *background [color : `#454a4c`](https://github.com/milankomaj/data-livewallpaper/blob/b5c08d901c4341d0178ba37436c8bee609b97a44/app/src/main/res/values/colors.xml#L22)* , *images:* *`*.png`* to  [`*.webp`](https://developers.google.com/speed/webp)
 - ##### Changed *[font](app/src/main/res/font/mon.ttf) [(`86,95`)](https://github.com/milankomaj/data-livewallpaper/blob/b5c08d901c4341d0178ba37436c8bee609b97a44/app/src/main/java/com/digitalwellbeingexperiments/toolkit/datalivewallpaper/UnlockCounterWallpaper.kt#L81)* : [ Cascadia Code :copyright:](https://github.com/microsoft/cascadia-code) ([SIL Open Font License 1.1 ](https://github.com/microsoft/cascadia-code/blob/main/LICENSE)), *`textSize` : [(`144,145`)](https://github.com/milankomaj/data-livewallpaper/blob/b5c08d901c4341d0178ba37436c8bee609b97a44/app/src/main/java/com/digitalwellbeingexperiments/toolkit/datalivewallpaper/UnlockCounterWallpaper.kt#L143)*
 - #####  [![Unit tests](https://github.com/milankomaj/data-livewallpaper/actions/workflows/gradlew_test.yml/badge.svg?branch=master)](https://github.com/milankomaj/data-livewallpaper/actions/workflows/gradlew_test.yml)
-- #####  Unit tests: Sat Nov 21 12:24:35 CET 2026
+- #####  Unit tests: Sat Dec  5 23:40:35 CET 2026
 
 <img src="https://raw.githubusercontent.com/milankomaj/data-livewallpaper/master/.gitbook/assets/Screenshot.jpg" width="200" title="👉  With change  👈"> <img src="https://play-lh.googleusercontent.com/5jrV7gPOVdXPw54SXDEqnQIbQlfb6mziR5JDwu7-04rUofHSPp-cJo2TveEUXQvHjW4=w1366-h695" width="178" title="Original">
 
@@ -28,12 +28,12 @@
   
 **sha256** | **file**
 ---: | :---:
-38e484249d1055e073fbb3741fd82cbe8e99a95751d9a88653ac9bdc35dc4856|./artifacts/MyApp/data_live_wallpaper_motorola_edge_70_debug.apks
-e886c80688753add6784f5221e44c1026e969e96faa0445a1d6f63c17b9a3065|./artifacts/MyApp/data_live_wallpaper_relase_all.apks
-a8af3c1a94abe240a1d725b8703e1ca3105ccef6aa36bde524da6b6590287422|./artifacts/MyApp/data_live_wallpaper_motorola_edge_70_relase.apks
-a490d8bf20434b37f1f1db5d21b1cc8f75d54539d9cf2fde464c6274bccf2452|./artifacts/MyApp/data_live_wallpaper_debug_all.apks
-2ea2cce0aca81854ac149e8e2a598f0825f3ab39e88e925efb0b2bc496f50ca1|./artifacts/app/build/outputs/apk/release/data_live_wallpaper_release.apk
-cc0548ea8269cfeb5112a25ab98e2221530d0c49b8d1218f9dfc653dcec8716e|./artifacts/app/build/outputs/apk/debug/data_live_wallpaper_debug.apk
-12d4e454659dc00b7597993c8c65abc04abc12f9b60ecf6457087e3351e4d50d|./artifacts/app/build/outputs/bundle/release/app-release.aab
-19cfa16a3d15c7d96d5b8cae29e8931e77a9c24a52dc8a639d5ee3871bb333a5|./artifacts/app/build/outputs/bundle/debug/app-debug.aab
+2e19c534fbd16d30f740860270388378ffff366d0c5750f7c0ecc5b5692ff6c7|./artifacts/MyApp/data_live_wallpaper_motorola_edge_70_debug.apks
+c97fde2e95243a33cd786e6289bdcdf151e8b4ab1f43e6b2873f468295749b71|./artifacts/MyApp/data_live_wallpaper_relase_all.apks
+5caf681673010552b2265e8fffcdbcd908f86c7578571868a0fe527cd5e4c51d|./artifacts/MyApp/data_live_wallpaper_motorola_edge_70_relase.apks
+26ec7d25d93b53ed4e32b6024a8074d5e9a5a1f619c2f7147beae3ad5c84a747|./artifacts/MyApp/data_live_wallpaper_debug_all.apks
+f12a16f1aea127e32e7c09553431709837081cbfd9bb669bf60fe0a63817d3aa|./artifacts/app/build/outputs/apk/release/data_live_wallpaper_release.apk
+3827e78ab45bb892ca278619eb95992eb31648bbe24d7948e9a90339de39db1b|./artifacts/app/build/outputs/apk/debug/data_live_wallpaper_debug.apk
+f4965c9a7102bac0b721ad3e34619063fd64a64642f1bacdf99a5fdfc22e3a4b|./artifacts/app/build/outputs/bundle/release/app-release.aab
+47d54b7da1b848e4f8af6d3237fa8f58c20154d4ff20c37ec9c4279af03b0cde|./artifacts/app/build/outputs/bundle/debug/app-debug.aab
 </details>
